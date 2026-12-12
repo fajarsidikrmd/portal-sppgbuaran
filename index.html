@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id" class="h-full bg-[#F5F5F7] scroll-smooth">
+<html lang="id" class="h-full bg-[#F5F5F7]">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>sppgbuaran. — Satuan Pelayanan Pemenuhan Gizi Brebes Jatibarang Buaran</title>
-  <meta name="description" content="Portal resmi informasi publik Satuan Pelayanan Pemenuhan Gizi (SPPG) Brebes Jatibarang Buaran — Yayasan Lumina Untuk Negeri, Program Makan Bergizi Gratis (MBG) Badan Gizi Nasional.">
+  <meta name="description" content="Portal resmi informasi publik dan layanan terpadu Satuan Pelayanan Pemenuhan Gizi (SPPG) Brebes Jatibarang Buaran — Yayasan Lumina Untuk Negeri, Program Makan Bergizi Gratis (MBG) Badan Gizi Nasional.">
   <link rel="canonical" href="https://fajarsidikrmd.github.io/portal-sppgbuaran/">
 
   <!-- OPEN GRAPH / WHATSAPP LINK PREVIEW -->
@@ -26,1222 +26,361 @@
   <link rel="icon" type="image/png" href="https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png">
   <link rel="apple-touch-icon" href="https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png">
 
-  <!-- PRECONNECT & CDN ASSETS -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- APPLE HUMAN INTERFACE DESIGN SYSTEM TAILWIND CONFIG -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"SF Pro Text"', 'Inter', 'system-ui', 'sans-serif'],
-            mono: ['"SF Mono"', 'ui-monospace', 'SFMono-Regular', '"JetBrains Mono"', 'monospace']
-          },
-          colors: {
-            appleInk: '#1D1D1F',
-            appleGray: '#6E6E73',
-            appleMuted: '#86868B',
-            appleCanvas: '#F5F5F7',
-            appleSurface: '#FFFFFF',
-            appleBlue: '#0071E3',
-            appleGreen: '#34C759',
-            appleOrange: '#FF9500',
-            appleRed: '#FF3B30'
-          }
-        }
-      }
-    };
-  </script>
-
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
-      outline: none !important;
+      outline: none;
     }
 
-    html {
-      height: 100%;
-      -webkit-text-size-adjust: 100%;
-      scroll-behavior: smooth;
-    }
-
-    body {
+    html, body {
       margin: 0;
       padding: 0;
-      min-height: 100%;
-      background-color: #F5F5F7 !important;
-      color: #1D1D1F !important;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif !important;
-      letter-spacing: -0.011em;
-      zoom: 0.75 !important;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* Apple Frosted Dark Announcement Ribbon (1 Tema dengan Portal Data PM) */
-    #topAnnouncementBar {
-      position: sticky !important;
-      top: 0 !important;
       width: 100%;
-      height: 38px !important;
-      z-index: 100 !important;
-      background-color: rgba(29, 29, 31, 0.96) !important;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    /* Sticky Public Header */
-    #publicSiteHeader {
-      position: sticky !important;
-      top: 38px !important;
-      z-index: 90 !important;
-      background-color: rgba(255, 255, 255, 0.92);
-      backdrop-filter: saturate(180%) blur(20px);
-      -webkit-backdrop-filter: saturate(180%) blur(20px);
-      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
-    }
-
-    ::-webkit-scrollbar {
-      width: 5px;
-      height: 5px;
-    }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb {
-      background: rgba(0, 0, 0, 0.14);
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover { background: rgba(0, 0, 0, 0.24); }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 420, 'GRAD' 0, 'opsz' 22;
-      display: inline-block;
-      vertical-align: middle;
-      line-height: 1;
-    }
-
-    /* Apple Luminous Pill Badge */
-    .attio-spin-wrapper {
-      position: relative;
-      border-radius: 9999px;
-      padding: 1.3333px;
-      background: linear-gradient(135deg, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.16));
-      overflow: hidden;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 1;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-      height: 34px;
-      box-sizing: border-box;
-    }
-
-    .attio-spin-content {
-      position: relative;
-      background-color: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(12px);
-      border-radius: 9999px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 0 14px;
-      z-index: 10;
       height: 100%;
-      width: 100%;
-      transition: background-color 0.25s ease;
+      overflow: hidden;
+      background-color: #F5F5F7;
+      color: #1D1D1F;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* Public Editorial Surfaces */
-    .public-surface {
+    #gasAppFrame {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      margin: 0;
+      padding: 0;
+      display: block;
+      background-color: #F5F5F7;
+      z-index: 10;
+    }
+
+    /* Boot Splash & Setup Overlay */
+    #wrapperSplashOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background-color: #F5F5F7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    #wrapperSplashOverlay.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .splash-logo {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      margin-bottom: 20px;
+    }
+
+    .splash-bar-track {
+      width: 176px;
+      height: 4px;
+      border-radius: 9999px;
+      background-color: rgba(0, 0, 0, 0.09);
+      overflow: hidden;
+    }
+
+    .splash-bar-fill {
+      width: 45%;
+      height: 100%;
+      border-radius: 9999px;
+      background-color: #1D1D1F;
+      animation: loadingSlide 1.4s ease-in-out infinite alternate;
+    }
+
+    @keyframes loadingSlide {
+      0% { transform: translateX(-30%); width: 35%; }
+      100% { transform: translateX(130%); width: 55%; }
+    }
+
+    .splash-caption {
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #86868B;
+      letter-spacing: -0.01em;
+    }
+
+    /* Setup Card when GAS /exec URL is not yet configured */
+    #gasSetupCard {
+      display: none;
+      width: 100%;
+      max-width: 420px;
       background-color: #FFFFFF;
       border-radius: 24px;
-      border: 1px solid rgba(0, 0, 0, 0.055);
-      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.03), 0 1px 2px rgba(0, 0, 0, 0.02);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.06);
+      padding: 28px 24px;
+      text-align: left;
     }
 
-    .pwa-access-card {
-      background-color: #F5F5F7;
-      border-radius: 20px;
-      border: 1px solid rgba(0, 0, 0, 0.05);
-      touch-action: manipulation;
-      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+    #gasSetupCard h1 {
+      margin: 0 0 6px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1D1D1F;
+      letter-spacing: -0.015em;
     }
 
-    .pwa-access-card:hover {
-      background-color: #FFFFFF;
-      border-color: rgba(0, 0, 0, 0.14);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
-      transform: translateY(-2px);
+    #gasSetupCard p {
+      margin: 0 0 16px 0;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #6E6E73;
     }
 
-    button:not(:disabled), a.pub-btn {
-      touch-action: manipulation;
-      transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.16s ease, box-shadow 0.16s ease !important;
-    }
-
-    button:not(:disabled):active, a.pub-btn:active {
-      transform: scale(0.98);
-    }
-
-    /* Form Input Box */
-    .in-field-box {
-      position: relative;
-      background-color: #FFFFFF;
-      border: 1px solid rgba(0, 0, 0, 0.12);
+    .setup-input {
+      width: 100%;
+      height: 42px;
+      padding: 0 14px;
       border-radius: 12px;
-      height: 42px !important;
-      min-height: 42px !important;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      background-color: #F5F5F7;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      color: #1D1D1F;
+      margin-bottom: 12px;
+    }
+
+    .setup-input:focus {
+      background-color: #FFFFFF;
+      border-color: #1D1D1F;
+    }
+
+    .setup-btn {
+      width: 100%;
+      height: 42px;
+      border: none;
+      border-radius: 9999px;
+      background-color: #1D1D1F;
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .setup-btn:hover {
+      background-color: #000000;
+    }
+
+    .setup-hint {
+      margin-top: 12px;
+      font-size: 11px;
+      color: #86868B;
+      line-height: 1.5;
+    }
+
+    /* Floating gear trigger to update GAS /exec URL anytime */
+    #btnReconfigWrapper {
+      position: fixed;
+      bottom: 14px;
+      right: 14px;
+      z-index: 40;
+      width: 32px;
+      height: 32px;
+      border-radius: 9999px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      background-color: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      color: #6E6E73;
+      font-size: 14px;
       display: flex;
       align-items: center;
-      padding: 0 14px;
-      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0.45;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
-    .in-field-box:focus-within {
-      border-color: #1D1D1F;
-      box-shadow: 0 0 0 3px rgba(29, 29, 31, 0.08);
-    }
-    .in-field-input {
-      width: 100%;
-      height: 100%;
-      background: transparent;
-      border: none;
-      padding: 0;
-      font-size: 12.5px;
-      font-weight: 500;
+
+    #btnReconfigWrapper:hover {
+      opacity: 1;
+      transform: scale(1.06);
       color: #1D1D1F;
-    }
-
-    /* Modal Backdrop */
-    .modal-backdrop {
-      position: fixed !important;
-      top: 38px !important;
-      bottom: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      height: calc(100% - 38px) !important;
-      background-color: rgba(0, 0, 0, 0.38);
-      z-index: 110 !important;
-    }
-    .modal-backdrop.hidden {
-      display: none !important;
-    }
-    .modal-backdrop:not(.hidden) > div {
-      animation: modalPopIn 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes modalPopIn {
-      0% { opacity: 0; transform: scale(0.96) translateY(8px); }
-      100% { opacity: 1; transform: scale(1) translateY(0); }
-    }
-
-    .page-enter {
-      animation: pageFadeSlide 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes pageFadeSlide {
-      0% { opacity: 0; transform: translateY(10px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-
-    @keyframes toastRunOnce {
-      0% { transform: translateX(var(--container-width, 100cqw)); }
-      100% { transform: translateX(-100%); }
-    }
-    .toast-run-once {
-      animation: toastRunOnce var(--marquee-speed, 7.5s) linear 1 forwards;
-    }
-
-    /* Anchor offset for sticky header */
-    section[id] {
-      scroll-margin-top: 118px;
     }
   </style>
 </head>
-<body class="w-full min-h-full bg-[#F5F5F7] text-[#1D1D1F] antialiased">
+<body>
 
-  <!-- ========================================================================= -->
-  <!-- 1. TOP ANNOUNCEMENT RIBBON (INFORMASI LAYANAN PUBLIK & STATUS PERIODE)    -->
-  <!-- ========================================================================= -->
-  <div id="topAnnouncementBar" class="sticky top-0 w-full text-white text-[12px] sm:text-[13px] h-[38px] p-0 flex items-center overflow-hidden select-none">
-    <div id="bannerDefaultContent" class="w-full h-full flex-1 text-center truncate px-4 flex items-center justify-center">
-      <a href="#layanan-pwa" class="hover:opacity-80 inline-flex items-center gap-1.5 font-normal tracking-tight text-white/95 transition-opacity">
-        <span id="bannerDefaultText">Satuan Pelayanan Pemenuhan Gizi (SPPG) Brebes Jatibarang Buaran • Program Makan Bergizi Gratis</span>
-        <span class="text-xs opacity-75">›</span>
-      </a>
+  <!-- FULLSCREEN GAS WEB APP FRAME -->
+  <iframe
+    id="gasAppFrame"
+    title="Portal Terpadu SPPG Brebes Jatibarang Buaran"
+    allow="geolocation; clipboard-read; clipboard-write"
+    loading="eager">
+  </iframe>
+
+  <!-- FLOATING WRAPPER CONFIG BUTTON -->
+  <button type="button" id="btnReconfigWrapper" onclick="openWrapperSetup()" title="Atur URL Web App GAS (/exec)">⚙</button>
+
+  <!-- SPLASH & CONFIG OVERLAY -->
+  <div id="wrapperSplashOverlay">
+    <div id="splashLoadingBox" style="display:flex; flex-direction:column; align-items:center;">
+      <img src="https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png" alt="Logo SPPG Buaran" class="splash-logo">
+      <div class="splash-bar-track">
+        <div class="splash-bar-fill"></div>
+      </div>
+      <div class="splash-caption">Memuat Portal SPPG Buaran...</div>
     </div>
 
-    <div id="bannerToastContent" class="hidden w-full h-full flex items-center overflow-hidden relative min-w-0 p-0">
-      <div id="toastRunner" class="inline-flex items-center gap-2 whitespace-nowrap will-change-transform px-4">
-        <span id="toastIcon" class="material-symbols-outlined text-sm text-[#34C759] flex-shrink-0">check_circle</span>
-        <span id="toastMsg" class="text-xs font-medium text-white">Notifikasi</span>
-      </div>
-      <button type="button" onclick="hideToast()" class="absolute right-0 top-0 bottom-0 px-3.5 bg-black/25 hover:bg-black/45 text-white/80 hover:text-white flex items-center justify-center text-xs transition-colors z-20 cursor-pointer">
-        ✕
-      </button>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- 2. PUBLIC WEBSITE NAVIGATION BAR (ARSITEKTUR PORTAL PUBLIK)               -->
-  <!-- ========================================================================= -->
-  <header id="publicSiteHeader" class="h-16 px-4 sm:px-8 flex items-center justify-center">
-    <div class="w-full max-w-5xl flex items-center justify-between gap-4">
-
-      <!-- Brand Identity -->
-      <a href="#beranda" class="flex items-center gap-2.5 min-w-0 flex-shrink-0" title="Beranda SPPG Buaran">
-        <img src="https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar-kiri.png"
-             class="h-9 sm:h-10 w-auto max-w-[190px] object-contain object-left pointer-events-none select-none"
-             alt="Logo SPPG Buaran">
-      </a>
-
-      <!-- Public Navigation Menu (Desktop) -->
-      <nav aria-label="Navigasi utama publik" class="hidden md:flex items-center gap-6 text-[13px] font-medium text-[#6E6E73]">
-        <a href="#profil" class="hover:text-[#1D1D1F] transition-colors">Profil Lembaga</a>
-        <a href="#standar-mutu" class="hover:text-[#1D1D1F] transition-colors">Standar &amp; Alur</a>
-        <a href="#mitra-layanan" class="hover:text-[#1D1D1F] transition-colors">Titik Layanan</a>
-        <a href="#pengelola" class="hover:text-[#1D1D1F] transition-colors">Pengelola</a>
-        <a href="#informasi" class="hover:text-[#1D1D1F] transition-colors">Informasi</a>
-      </nav>
-
-      <!-- Right Actions: Install PWA & Portal Admin/Petugas CTA -->
-      <div class="flex items-center gap-2 flex-shrink-0">
-        <button type="button" id="btnInstallPwa" onclick="triggerInstallPwa()" class="hidden h-9 px-3.5 rounded-full bg-[#F5F5F7] hover:bg-black/[0.08] text-[#1D1D1F] items-center justify-center gap-1.5 cursor-pointer text-xs font-semibold">
-          <span class="material-symbols-outlined text-base">install_mobile</span>
-          <span class="hidden sm:inline">Pasang</span>
-        </button>
-
-        <a href="#layanan-pwa" class="pub-btn h-9 px-4 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-semibold inline-flex items-center gap-1.5 shadow-[0_2px_8px_rgba(0,0,0,0.12)]">
-          <span class="material-symbols-outlined text-[16px]">apps</span>
-          <span>Portal Admin &amp; PIC</span>
-        </a>
-
-        <!-- Mobile Menu Toggle -->
-        <button type="button" onclick="toggleMobilePublicMenu()" aria-label="Menu navigasi" class="md:hidden w-9 h-9 rounded-full bg-[#F5F5F7] hover:bg-black/[0.08] text-[#1D1D1F] flex items-center justify-center cursor-pointer">
-          <span id="iconMobileMenu" class="material-symbols-outlined text-lg">menu</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Dropdown Navigation -->
-    <div id="mobilePublicMenuDrawer" class="hidden md:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-xl border-b border-black/[0.08] px-5 py-4 shadow-xl space-y-2 text-xs font-semibold text-[#1D1D1F]">
-      <a href="#profil" onclick="toggleMobilePublicMenu(false)" class="block py-2 px-3 rounded-xl hover:bg-[#F5F5F7]">Profil Lembaga</a>
-      <a href="#standar-mutu" onclick="toggleMobilePublicMenu(false)" class="block py-2 px-3 rounded-xl hover:bg-[#F5F5F7]">Standar Gizi &amp; Alur Kerja</a>
-      <a href="#mitra-layanan" onclick="toggleMobilePublicMenu(false)" class="block py-2 px-3 rounded-xl hover:bg-[#F5F5F7]">Jangkauan Titik Layanan (26 Unit)</a>
-      <a href="#pengelola" onclick="toggleMobilePublicMenu(false)" class="block py-2 px-3 rounded-xl hover:bg-[#F5F5F7]">Struktur Pengelola Dapur</a>
-      <a href="#informasi" onclick="toggleMobilePublicMenu(false)" class="block py-2 px-3 rounded-xl hover:bg-[#F5F5F7]">Pertanyaan Umum &amp; Kontak</a>
-      <div class="pt-2 border-t border-black/[0.06]">
-        <a href="#layanan-pwa" onclick="toggleMobilePublicMenu(false)" class="w-full h-10 px-4 rounded-full bg-[#1D1D1F] text-white flex items-center justify-center gap-1.5">
-          <span class="material-symbols-outlined text-base">apps</span>
-          <span>Masuk ke Aplikasi PWA</span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <!-- ========================================================================= -->
-  <!-- 3. MAIN PUBLIC CONTENT FLOW                                               -->
-  <!-- ========================================================================= -->
-  <main id="beranda" class="w-full px-4 py-6 sm:px-8 sm:py-9 space-y-10 max-w-5xl mx-auto page-enter">
-
-    <!-- ======================================================================= -->
-    <!-- HERO SECTION: PROFIL PUBLIK & IDENTITAS RESMI SPPG BUARAN               -->
-    <!-- ======================================================================= -->
-    <section class="public-surface overflow-hidden">
-      <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-
-        <!-- Kolom Teks Editorial Publik (7 Kolom) -->
-        <div class="lg:col-span-7 p-6 sm:p-9 lg:p-10 flex flex-col justify-between space-y-6 bg-white">
-          <div class="space-y-4">
-            <!-- Pill Lembaga -->
-            <div class="attio-spin-wrapper">
-              <div class="attio-spin-content">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#34C759]"></span>
-                <span class="text-[11px] font-semibold text-[#1D1D1F] tracking-tight">Program Makan Bergizi Gratis • BGN</span>
-              </div>
-            </div>
-
-            <h1 class="text-2xl sm:text-4xl lg:text-[40px] font-bold tracking-[-0.028em] text-[#1D1D1F] leading-[1.12]">
-              Satuan Pelayanan Pemenuhan Gizi Buaran.
-            </h1>
-
-            <p class="text-xs sm:text-sm text-[#424245] leading-relaxed max-w-xl">
-              Unit pelaksana dapur gizi terpadu di bawah naungan <strong class="font-semibold text-[#1D1D1F]">Yayasan Lumina Untuk Negeri</strong> yang melayani pemenuhan gizi harian bagi peserta didik dan kelompok 3B (Balita, Ibu Hamil, Ibu Menyusui) di wilayah Buaran dan Jatibarang, Kabupaten Brebes.
-            </p>
-          </div>
-
-          <!-- Public Action Buttons -->
-          <div class="space-y-5">
-            <div class="flex flex-wrap items-center gap-2.5">
-              <a href="#profil" class="pub-btn h-11 px-6 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-semibold inline-flex items-center gap-2 shadow-[0_4px_14px_rgba(0,0,0,0.12)]">
-                <span>Tentang SPPG Buaran</span>
-                <span class="material-symbols-outlined text-base">arrow_downward</span>
-              </a>
-              <a href="#mitra-layanan" class="pub-btn h-11 px-5 rounded-full bg-[#F5F5F7] hover:bg-black/[0.08] text-[#1D1D1F] text-xs font-semibold inline-flex items-center gap-1.5">
-                <span class="material-symbols-outlined text-base">location_on</span>
-                <span>26 Titik Layanan</span>
-              </a>
-            </div>
-
-            <!-- Public Key Facts Strip -->
-            <div class="pt-5 border-t border-black/[0.06] grid grid-cols-3 gap-3 text-left">
-              <div>
-                <span class="text-[10.5px] font-medium text-[#86868B] block">Kode Unit BGN</span>
-                <span class="text-sm sm:text-base font-bold font-mono text-[#1D1D1F] mt-0.5 block">B1X4C7VU</span>
-              </div>
-              <div>
-                <span class="text-[10.5px] font-medium text-[#86868B] block">Beroperasi Sejak</span>
-                <span class="text-sm sm:text-base font-bold text-[#1D1D1F] mt-0.5 block">27 Okt 2025</span>
-              </div>
-              <div>
-                <span class="text-[10.5px] font-medium text-[#86868B] block">Siklus Saat Ini</span>
-                <span id="heroCurrentPeriodLabel" class="text-sm sm:text-base font-bold text-[#1D1D1F] mt-0.5 block">Periode --</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kolom Visual Studio: Banner Siswi SD SPPG Buaran (5 Kolom) -->
-        <div class="lg:col-span-5 relative min-h-[260px] sm:min-h-[320px] lg:min-h-full bg-[#F5F5F7] border-t lg:border-t-0 lg:border-l border-black/[0.05] overflow-hidden">
-          <img src="https://fajarsidikrmd.github.io/portal-sppgbuaran/banner-portal.png"
-               onerror="this.onerror=null; this.src='./banner-portal.png';"
-               alt="Pelayanan Gizi Siswi SPPG Brebes Jatibarang Buaran"
-               class="absolute inset-0 w-full h-full object-cover object-[64%_20%] sm:object-[65%_20%] pointer-events-none select-none">
-
-          <!-- Subtle Bottom Scrim untuk Melindungi Keterbacaan Badge -->
-          <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-black/5 to-transparent pointer-events-none"></div>
-
-          <!-- Caption Pill Kontras Tinggi di Sudut Bawah Gambar -->
-          <div class="absolute bottom-4 left-4 right-4 z-10 p-3.5 rounded-2xl bg-white/95 backdrop-blur-md border border-black/[0.08] shadow-[0_8px_24px_rgba(0,0,0,0.12)] flex items-center justify-between gap-2.5 text-xs">
-            <div class="min-w-0">
-              <span class="font-bold text-[#1D1D1F] block truncate">SPPG Brebes Jatibarang Buaran</span>
-              <span class="text-[11px] font-medium text-[#424245] block truncate mt-0.5">Kec. Jatibarang, Kab. Brebes, Jawa Tengah</span>
-            </div>
-            <span class="px-2.5 py-1 rounded-full bg-[#34C759]/15 text-[#1E7E34] text-[10.5px] font-bold flex-shrink-0 inline-flex items-center gap-1">
-              <span class="w-1.5 h-1.5 rounded-full bg-[#34C759]"></span>
-              <span>Aktif</span>
-            </span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- SECTION 1: PROFIL LEMBAGA, VISI & MISI PELAYANAN                        -->
-    <!-- ======================================================================= -->
-    <section id="profil" class="space-y-4">
-      <div class="px-1">
-        <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider block">Profil Lembaga</span>
-        <h2 class="text-xl sm:text-2xl font-bold text-[#1D1D1F] tracking-tight mt-0.5">
-          Komitmen Pemenuhan Gizi Generasi Bangsa
-        </h2>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
-        <!-- Kartu Profil Utama -->
-        <div class="lg:col-span-7 public-surface p-6 sm:p-7 space-y-4 flex flex-col justify-between">
-          <div class="space-y-3">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F5F5F7] text-[11px] font-semibold text-[#1D1D1F]">
-              <span class="material-symbols-outlined text-sm">verified</span>
-              <span>Mitra Pelaksana Badan Gizi Nasional (BGN)</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-bold text-[#1D1D1F] tracking-tight">
-              Tentang SPPG Brebes Jatibarang Buaran
-            </h3>
-            <p class="text-xs sm:text-[13px] text-[#424245] leading-relaxed">
-              SPPG Brebes Jatibarang Buaran merupakan dapur produksi dan pusat distribusi makanan bergizi yang dikelola oleh <strong>Yayasan Lumina Untuk Negeri</strong>. Setiap hari kerja (Senin–Jumat), tim dapur menyiapkan dan mendistribusikan paket makanan bergizi seimbang yang disesuaikan dengan kebutuhan kalori kelompok usia penerima manfaat.
-            </p>
-            <p class="text-xs sm:text-[13px] text-[#424245] leading-relaxed">
-              Seluruh proses—mulai dari verifikasi data sasaran berbasis Dapodik/EMIS dan Posyandu, penimbangan gramasi gizi, uji organoleptik sebelum pengiriman, hingga serah terima ompreng—tercatat secara digital untuk menjamin ketepatan sasaran dan keamanan pangan.
-            </p>
-          </div>
-
-          <div class="pt-4 border-t border-black/[0.05] grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-            <div class="p-3 rounded-2xl bg-[#F5F5F7]">
-              <span class="text-[10.5px] text-[#6E6E73] block">Satuan Pendidikan</span>
-              <strong class="text-base font-bold text-[#1D1D1F] mt-0.5 block">15 Sekolah</strong>
-            </div>
-            <div class="p-3 rounded-2xl bg-[#F5F5F7]">
-              <span class="text-[10.5px] text-[#6E6E73] block">Posyandu 3B</span>
-              <strong class="text-base font-bold text-[#1D1D1F] mt-0.5 block">11 Pos</strong>
-            </div>
-            <div class="p-3 rounded-2xl bg-[#F5F5F7]">
-              <span class="text-[10.5px] text-[#6E6E73] block">Kategori Porsi</span>
-              <strong class="text-base font-bold text-[#1D1D1F] mt-0.5 block">Kecil &amp; Besar</strong>
-            </div>
-            <div class="p-3 rounded-2xl bg-[#F5F5F7]">
-              <span class="text-[10.5px] text-[#6E6E73] block">Siklus Layanan</span>
-              <strong class="text-base font-bold text-[#1D1D1F] mt-0.5 block">14 Hari Kerja</strong>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kartu Visi & Misi -->
-        <div class="lg:col-span-5 public-surface p-6 sm:p-7 space-y-5 flex flex-col justify-between">
-          <div class="space-y-4">
-            <div class="space-y-1.5">
-              <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider">Visi Layanan</span>
-              <p class="text-xs sm:text-[13px] font-semibold text-[#1D1D1F] leading-relaxed">
-                Mewujudkan layanan pemenuhan gizi masyarakat yang higienis, tepat sasaran, transparan, dan berkelanjutan di wilayah Jatibarang dan sekitarnya.
-              </p>
-            </div>
-
-            <div class="pt-3 border-t border-black/[0.05] space-y-2.5">
-              <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider block">Misi Utama</span>
-              <ul class="space-y-2.5 text-xs text-[#424245]">
-                <li class="flex items-start gap-2.5">
-                  <span class="w-5 h-5 rounded-full bg-[#1D1D1F] text-white text-[10px] font-bold flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
-                  <span>Menyajikan menu harian sesuai standar Angka Kecukupan Gizi (AKG) yang diawasi langsung oleh Ahli Gizi.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="w-5 h-5 rounded-full bg-[#1D1D1F] text-white text-[10px] font-bold flex items-center justify-center flex-shrink-0 mt-0.5">2</span>
-                  <span>Menjaga rantai keamanan pangan melalui uji organoleptik ketat dan sanitasi peralatan makan ompreng.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="w-5 h-5 rounded-full bg-[#1D1D1F] text-white text-[10px] font-bold flex items-center justify-center flex-shrink-0 mt-0.5">3</span>
-                  <span>Mengintegrasikan pendataan digital bersama pihak sekolah, madrasah, dan kader posyandu secara akuntabel.</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="p-3.5 rounded-2xl bg-[#F5F5F7] flex items-center justify-between text-xs">
-            <span class="text-[#6E6E73]">Zona Waktu Operasional</span>
-            <span id="liveWibClock" class="font-mono font-semibold text-[#1D1D1F]">--:-- WIB</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- SECTION 2: STANDAR MUTU GIZI & ALUR OPERASIONAL HARIAN                  -->
-    <!-- ======================================================================= -->
-    <section id="standar-mutu" class="space-y-4">
-      <div class="px-1">
-        <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider block">Transparansi &amp; Standar Mutu</span>
-        <h2 class="text-xl sm:text-2xl font-bold text-[#1D1D1F] tracking-tight mt-0.5">
-          Klasifikasi Porsi &amp; Alur Penyiapan Harian
-        </h2>
-      </div>
-
-      <!-- Klasifikasi 2 Jenis Porsi -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div class="public-surface p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="px-3 py-1 rounded-full bg-[#0071E3]/10 text-[#0071E3] text-xs font-semibold">Porsi Kecil</span>
-            <span class="text-[11px] font-mono text-[#86868B]">Kelompok Usia Dini</span>
-          </div>
-          <h3 class="text-base font-bold text-[#1D1D1F]">Balita, PAUD/KB/TK/RA, &amp; SD Kelas 1–3</h3>
-          <p class="text-xs text-[#6E6E73] leading-relaxed">
-            Diformulasikan dengan takaran energi, protein, lemak, karbohidrat, dan serat yang disesuaikan bagi pertumbuhan anak usia balita (12–59 bulan) hingga jenjang sekolah dasar kelas awal.
-          </p>
-        </div>
-
-        <div class="public-surface p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="px-3 py-1 rounded-full bg-[#1D1D1F] text-white text-xs font-semibold">Porsi Besar</span>
-            <span class="text-[11px] font-mono text-[#86868B]">Kelompok Remaja &amp; Dewasa</span>
-          </div>
-          <h3 class="text-base font-bold text-[#1D1D1F]">SD Kelas 4–6, SMP, SMK, PTK, &amp; Ibu Hamil/Menyusui</h3>
-          <p class="text-xs text-[#6E6E73] leading-relaxed">
-            Diformulasikan untuk memenuhi kebutuhan gizi remaja sekolah menengah, pendidik/tenaga kependidikan (PTK), serta dukungan nutrisi bagi Ibu Hamil dan Ibu Menyusui.
-          </p>
-        </div>
-      </div>
-
-      <!-- 4 Tahap Alur Harian Dapur -->
-      <div class="public-surface p-6 sm:p-7 space-y-4">
-        <div class="flex items-center justify-between">
-          <h3 class="text-sm sm:text-base font-bold text-[#1D1D1F]">Alur Kendali Mutu &amp; Distribusi Harian</h3>
-          <span class="text-[11px] font-mono text-[#86868B]">Senin – Jumat</span>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-xs">
-          <div class="p-4 rounded-2xl bg-[#F5F5F7] space-y-1.5">
-            <span class="text-[11px] font-mono font-bold text-[#86868B]">01 • PERSIAPAN</span>
-            <h4 class="font-bold text-[#1D1D1F]">Sortasi Bahan Segar</h4>
-            <p class="text-[11.5px] text-[#6E6E73] leading-relaxed">Pemeriksaan kualitas bahan baku pangan dan penimbangan sesuai kebutuhan porsi harian.</p>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-[#F5F5F7] space-y-1.5">
-            <span class="text-[11px] font-mono font-bold text-[#86868B]">02 • PENGOLAHAN</span>
-            <h4 class="font-bold text-[#1D1D1F]">Produksi Higienis</h4>
-            <p class="text-[11.5px] text-[#6E6E73] leading-relaxed">Pemasakan terstandar oleh tim juru masak dengan pengawasan sanitasi dan gramasi gizi.</p>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-[#F5F5F7] space-y-1.5">
-            <span class="text-[11px] font-mono font-bold text-[#86868B]">03 • UJI MUTU</span>
-            <h4 class="font-bold text-[#1D1D1F]">Pemorsian &amp; Organoleptik</h4>
-            <p class="text-[11.5px] text-[#6E6E73] leading-relaxed">Pengisian ompreng Porsi Kecil/Besar, penandaan alergi khusus, dan uji sampel organoleptik.</p>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-[#F5F5F7] space-y-1.5">
-            <span class="text-[11px] font-mono font-bold text-[#86868B]">04 • DISTRIBUSI</span>
-            <h4 class="font-bold text-[#1D1D1F]">Pengiriman &amp; BAST</h4>
-            <p class="text-[11.5px] text-[#6E6E73] leading-relaxed">Pengantaran terjadwal Batch 1 &amp; Batch 2 ke sekolah dan posyandu disertai Berita Acara Serah Terima.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- SECTION 3: JANGKAUAN MITRA & TITIK LAYANAN (26 UNIT AKTIF)              -->
-    <!-- ======================================================================= -->
-    <section id="mitra-layanan" class="space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 px-1">
-        <div>
-          <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider block">Jangkauan Wilayah</span>
-          <h2 class="text-xl sm:text-2xl font-bold text-[#1D1D1F] tracking-tight mt-0.5">
-            Mitra Satuan Pendidikan &amp; Posyandu
-          </h2>
-        </div>
-
-        <!-- Filter Tabs Publik -->
-        <div class="inline-flex items-center p-1 rounded-full bg-white border border-black/[0.06] shadow-[0_1px_3px_rgba(0,0,0,0.02)] self-start">
-          <button type="button" id="btnMitraAll" onclick="filterPublicPartners('ALL')" class="h-7 px-3.5 rounded-full bg-[#1D1D1F] text-white text-[11px] font-semibold cursor-pointer transition-all">
-            Semua (26)
-          </button>
-          <button type="button" id="btnMitraSekolah" onclick="filterPublicPartners('SEKOLAH')" class="h-7 px-3.5 rounded-full text-[#6E6E73] hover:text-[#1D1D1F] text-[11px] font-semibold cursor-pointer transition-all">
-            Sekolah (15)
-          </button>
-          <button type="button" id="btnMitraPosyandu" onclick="filterPublicPartners('POSYANDU')" class="h-7 px-3.5 rounded-full text-[#6E6E73] hover:text-[#1D1D1F] text-[11px] font-semibold cursor-pointer transition-all">
-            Posyandu 3B (11)
-          </button>
-        </div>
-      </div>
-
-      <div class="public-surface p-5 sm:p-6 space-y-4">
-        <div id="publicPartnerGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs"></div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- SECTION 4: STRUKTUR PENGELOLA & MANAJEMEN DAPUR                         -->
-    <!-- ======================================================================= -->
-    <section id="pengelola" class="space-y-4">
-      <div class="px-1">
-        <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider block">Tata Kelola</span>
-        <h2 class="text-xl sm:text-2xl font-bold text-[#1D1D1F] tracking-tight mt-0.5">
-          Manajemen Dapur SPPG Buaran
-        </h2>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
-        <div class="public-surface p-5 space-y-3">
-          <div class="w-10 h-10 rounded-full bg-[#1D1D1F] text-white font-bold text-xs flex items-center justify-center">AA</div>
-          <div>
-            <span class="text-[10.5px] font-semibold text-[#86868B] block">Kepala SPPG Buaran</span>
-            <h3 class="text-sm font-bold text-[#1D1D1F] mt-0.5">Arifianto Aji Prasetyo, S.M.</h3>
-          </div>
-          <p class="text-[11px] text-[#6E6E73] leading-relaxed">Penanggung jawab operasional harian dan koordinasi kelembagaan dapur.</p>
-        </div>
-
-        <div class="public-surface p-5 space-y-3">
-          <div class="w-10 h-10 rounded-full bg-[#1D1D1F] text-white font-bold text-xs flex items-center justify-center">SM</div>
-          <div>
-            <span class="text-[10.5px] font-semibold text-[#86868B] block">Pengawas Gizi (Ahli Gizi)</span>
-            <h3 class="text-sm font-bold text-[#1D1D1F] mt-0.5">Sri Mulyaningsih, A.Md.Gz.</h3>
-          </div>
-          <p class="text-[11px] text-[#6E6E73] leading-relaxed">Penyusunan siklus menu, standar kecukupan gizi (AKG), dan uji organoleptik.</p>
-        </div>
-
-        <div class="public-surface p-5 space-y-3">
-          <div class="w-10 h-10 rounded-full bg-[#1D1D1F] text-white font-bold text-xs flex items-center justify-center">RW</div>
-          <div>
-            <span class="text-[10.5px] font-semibold text-[#86868B] block">Pengawas Keuangan</span>
-            <h3 class="text-sm font-bold text-[#1D1D1F] mt-0.5">Reni Widya Karlina</h3>
-          </div>
-          <p class="text-[11px] text-[#6E6E73] leading-relaxed">Tata kelola administrasi anggaran, pengadaan bahan baku, dan pelaporan keuangan.</p>
-        </div>
-
-        <div class="public-surface p-5 space-y-3">
-          <div class="w-10 h-10 rounded-full bg-[#1D1D1F] text-white font-bold text-xs flex items-center justify-center">FS</div>
-          <div>
-            <span class="text-[10.5px] font-semibold text-[#86868B] block">Asisten Lapangan &amp; Admin</span>
-            <h3 class="text-sm font-bold text-[#1D1D1F] mt-0.5">Fajar Sidik Romadon</h3>
-          </div>
-          <p class="text-[11px] text-[#6E6E73] leading-relaxed">Koordinasi distribusi lapangan, sinkronisasi data sasaran BGN, dan sistem informasi.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- SECTION 5: LAYANAN DIGITAL & DAFTAR PWA (AKSES ADMIN & PETUGAS)         -->
-    <!-- ======================================================================= -->
-    <section id="layanan-pwa" class="public-surface overflow-hidden">
-      <div class="min-h-[56px] px-5 sm:px-7 py-3.5 bg-[#FBFBFD] border-b border-black/[0.05] flex flex-wrap items-center justify-between gap-2.5">
-        <div class="flex items-center gap-2 min-w-0">
-          <span class="material-symbols-outlined text-[19px] text-[#1D1D1F]">admin_panel_settings</span>
-          <div>
-            <h2 class="text-sm sm:text-base font-bold text-[#1D1D1F] tracking-tight">
-              Portal Layanan Digital (Akses Admin &amp; Petugas)
-            </h2>
-          </div>
-        </div>
-
-        <div class="flex items-center gap-2">
-          <span class="px-2.5 py-1 rounded-full bg-[#F5F5F7] text-[11px] font-medium text-[#6E6E73]">Khusus Pengelola &amp; PIC</span>
-          <button type="button" onclick="openUrlConfigModal()" class="h-7 px-3 rounded-full bg-white hover:bg-[#F5F5F7] border border-black/[0.08] text-[11px] font-semibold text-[#1D1D1F] cursor-pointer">
-            Atur URL
-          </button>
-        </div>
-      </div>
-
-      <div class="p-5 sm:p-7 space-y-5">
-        <p class="text-xs text-[#6E6E73] leading-relaxed max-w-2xl">
-          Daftar aplikasi Progressive Web App (PWA) terintegrasi yang digunakan oleh Administrator Dapur, Manajemen Yayasan, serta PIC Sekolah dan Posyandu untuk pengelolaan data operasional:
-        </p>
-
-        <!-- 3 Sub-PWA Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-
-          <!-- 1. PWA Super Admin -->
-          <div class="pwa-access-card p-5 flex flex-col justify-between gap-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <div class="w-10 h-10 rounded-2xl bg-[#1D1D1F] text-white flex items-center justify-center">
-                  <span class="material-symbols-outlined text-xl">admin_panel_settings</span>
-                </div>
-                <span class="text-[10px] font-mono font-semibold px-2.5 py-0.5 rounded-full bg-white text-[#6E6E73] border border-black/[0.05]">01 • ADMIN</span>
-              </div>
-              <div>
-                <h3 class="text-sm font-bold text-[#1D1D1F]">PWA Super Admin</h3>
-                <p class="text-[11.5px] text-[#6E6E73] leading-relaxed mt-1">
-                  Pusat kendali manajemen dapur, otorisasi akun PIC, dispensasi jendela entri, dan pemeliharaan master data.
-                </p>
-              </div>
-            </div>
-
-            <div class="space-y-2.5 pt-3 border-t border-black/[0.06]">
-              <span id="displayUrlSuperAdmin" class="text-[10.5px] font-mono text-[#86868B] block truncate">fajarsidikrmd.github.io/admin-sppgbuaran</span>
-              <a id="cardLinkSuperAdmin"
-                 href="https://fajarsidikrmd.github.io/admin-sppgbuaran/"
-                 class="pub-btn w-full h-9 px-4 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-semibold flex items-center justify-between group">
-                <span>Masuk Super Admin</span>
-                <span class="material-symbols-outlined text-sm group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- 2. PWA Portal Data Penerima Manfaat -->
-          <div class="pwa-access-card p-5 flex flex-col justify-between gap-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <div class="w-10 h-10 rounded-2xl bg-[#1D1D1F] text-white flex items-center justify-center">
-                  <span class="material-symbols-outlined text-xl">database</span>
-                </div>
-                <span class="text-[10px] font-mono font-semibold px-2.5 py-0.5 rounded-full bg-white text-[#1D1D1F] border border-black/[0.05]">02 • DATA PM</span>
-              </div>
-              <div>
-                <h3 class="text-sm font-bold text-[#1D1D1F]">PWA Portal Data Penerima Manfaat</h3>
-                <p class="text-[11.5px] text-[#6E6E73] leading-relaxed mt-1">
-                  Pendataan penerima manfaat sekolah &amp; 3B Posyandu, verifikasi KK karantina, ekspor BGN, dan peta distribusi.
-                </p>
-              </div>
-            </div>
-
-            <div class="space-y-2.5 pt-3 border-t border-black/[0.06]">
-              <span id="displayUrlPm" class="text-[10.5px] font-mono text-[#86868B] block truncate">fajarsidikrmd.github.io/pm-sppgbuaran</span>
-              <a id="cardLinkPm"
-                 href="https://fajarsidikrmd.github.io/pm-sppgbuaran/"
-                 class="pub-btn w-full h-9 px-4 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-semibold flex items-center justify-between group">
-                <span>Masuk Data PM</span>
-                <span class="material-symbols-outlined text-sm group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- 3. PWA Kaldis -->
-          <div class="pwa-access-card p-5 flex flex-col justify-between gap-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <div class="w-10 h-10 rounded-2xl bg-[#1D1D1F] text-white flex items-center justify-center">
-                  <span class="material-symbols-outlined text-xl">event_note</span>
-                </div>
-                <span class="text-[10px] font-mono font-semibold px-2.5 py-0.5 rounded-full bg-white text-[#6E6E73] border border-black/[0.05]">03 • KALDIS</span>
-              </div>
-              <div>
-                <h3 class="text-sm font-bold text-[#1D1D1F]">PWA Kaldis</h3>
-                <p class="text-[11.5px] text-[#6E6E73] leading-relaxed mt-1">
-                  Kalender distribusi harian untuk pencatatan porsi kecil, porsi besar, buffer, dan status operasional instansi.
-                </p>
-              </div>
-            </div>
-
-            <div class="space-y-2.5 pt-3 border-t border-black/[0.06]">
-              <span id="displayUrlKaldis" class="text-[10.5px] font-mono text-[#86868B] block truncate">fajarsidikrmd.github.io/kaldis-sppgbuaran</span>
-              <a id="cardLinkKaldis"
-                 href="https://fajarsidikrmd.github.io/kaldis-sppgbuaran/"
-                 class="pub-btn w-full h-9 px-4 rounded-full bg-[#1D1D1F] hover:bg-black text-white text-xs font-semibold flex items-center justify-between group">
-                <span>Masuk Kaldis</span>
-                <span class="material-symbols-outlined text-sm group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- SECTION 6: INFORMASI PUBLIK & PERTANYAAN UMUM (FAQ)                     -->
-    <!-- ======================================================================= -->
-    <section id="informasi" class="space-y-4">
-      <div class="px-1">
-        <span class="text-[11px] font-semibold text-[#86868B] uppercase tracking-wider block">Informasi Publik</span>
-        <h2 class="text-xl sm:text-2xl font-bold text-[#1D1D1F] tracking-tight mt-0.5">
-          Pertanyaan yang Sering Diajukan
-        </h2>
-      </div>
-
-      <div class="public-surface divide-y divide-black/[0.06] overflow-hidden text-xs">
-        <details class="group p-5 sm:px-7" open>
-          <summary class="font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>Siapa saja penerima manfaat yang dilayani oleh SPPG Buaran?</span>
-            <span class="material-symbols-outlined text-base text-[#86868B] group-open:rotate-180 transition-transform">expand_more</span>
-          </summary>
-          <p class="text-[#6E6E73] leading-relaxed mt-2.5">
-            SPPG Brebes Jatibarang Buaran melayani peserta didik dari jenjang PAUD/KB/TK/RA, SD, SMP, hingga SMK, pendidik dan tenaga kependidikan (PTK), serta sasaran 3B (Anak Balita usia 12–59 bulan, Ibu Hamil, dan Ibu Menyusui) melalui Posyandu di wilayah Buaran dan Rengasbandung.
-          </p>
-        </details>
-
-        <details class="group p-5 sm:px-7">
-          <summary class="font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>Bagaimana orang tua/wali melaporkan kebutuhan alergi makanan khusus anak?</span>
-            <span class="material-symbols-outlined text-base text-[#86868B] group-open:rotate-180 transition-transform">expand_more</span>
-          </summary>
-          <p class="text-[#6E6E73] leading-relaxed mt-2.5">
-            Orang tua atau wali dapat menyampaikan informasi alergi makanan (seperti alergi telur, udang/seafood, atau kacang) kepada wali kelas / PIC sekolah atau kader Posyandu setempat agar dicatat pada sistem pendataan penerima manfaat sebelum siklus periode berikutnya berjalan.
-          </p>
-        </details>
-
-        <details class="group p-5 sm:px-7">
-          <summary class="font-bold text-[#1D1D1F] cursor-pointer list-none flex items-center justify-between gap-2">
-            <span>Bagaimana alur masuk bagi Admin dan PIC Sekolah/Posyandu?</span>
-            <span class="material-symbols-outlined text-base text-[#86868B] group-open:rotate-180 transition-transform">expand_more</span>
-          </summary>
-          <p class="text-[#6E6E73] leading-relaxed mt-2.5">
-            Halaman beranda ini bersifat terbuka untuk informasi publik. Untuk pengelolaan data, Admin Dapur dan PIC masing-masing instansi dapat memilih aplikasi yang sesuai pada bagian <strong>Portal Layanan Digital</strong> di atas dan masuk menggunakan email serta PIN resmi yang telah terdaftar.
-          </p>
-        </details>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ========================================================================= -->
-  <!-- 4. PUBLIC INSTITUTIONAL FOOTER                                            -->
-  <!-- ========================================================================= -->
-  <footer class="w-full border-t border-black/[0.06] bg-white mt-12">
-    <div class="max-w-5xl mx-auto px-4 py-8 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#6E6E73]">
-      <div class="space-y-1">
-        <p class="font-bold text-[#1D1D1F]">SPPG Brebes Jatibarang Buaran (ID: B1X4C7VU)</p>
-        <p class="text-[11px] text-[#86868B]">Yayasan Lumina Untuk Negeri • Jl. Raya Buaran Utama, Jatibarang, Kab. Brebes, Jawa Tengah</p>
-      </div>
-      <div class="flex flex-wrap items-center gap-4 text-[11px] font-medium">
-        <a href="#profil" class="hover:text-[#1D1D1F]">Profil</a>
-        <a href="#mitra-layanan" class="hover:text-[#1D1D1F]">Mitra Layanan</a>
-        <a href="#pengelola" class="hover:text-[#1D1D1F]">Pengelola</a>
-        <a href="#layanan-pwa" class="font-semibold text-[#1D1D1F] hover:underline">Akses PWA</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ========================================================================= -->
-  <!-- 5. MODAL KONFIGURASI URL SUB-PWA                                          -->
-  <!-- ========================================================================= -->
-  <div id="modalConfigUrls" class="fixed inset-0 z-[110] hidden modal-backdrop flex items-center justify-center p-4">
-    <div class="bg-white text-[#1D1D1F] w-full max-w-lg rounded-3xl shadow-2xl border border-black/[0.06] overflow-hidden flex flex-col max-h-[90vh]">
-      <div class="px-5 py-3.5 border-b border-black/[0.06] flex items-center justify-between bg-white/95">
-        <div>
-          <h3 class="text-sm font-semibold text-[#1D1D1F]">Konfigurasi URL Aplikasi PWA</h3>
-          <p class="text-[11px] text-[#86868B]">Sesuaikan alamat URL masing-masing sub-PWA</p>
-        </div>
-        <button type="button" onclick="closeUrlConfigModal()" class="w-8 h-8 rounded-full bg-[#F5F5F7] hover:bg-black/[0.08] text-[#1D1D1F] flex items-center justify-center cursor-pointer">
-          <span class="material-symbols-outlined text-base">close</span>
-        </button>
-      </div>
-
-      <form onsubmit="savePortalUrls(event)" class="p-5 sm:p-6 space-y-4 overflow-y-auto no-scrollbar text-xs">
-        <div class="space-y-1.5">
-          <label class="text-[11px] font-semibold text-[#1D1D1F] block">1. URL PWA Super Admin</label>
-          <div class="in-field-box">
-            <span class="material-symbols-outlined text-base text-[#86868B] mr-2 flex-shrink-0">admin_panel_settings</span>
-            <input type="url" id="inputUrlSuperAdmin" required placeholder="https://fajarsidikrmd.github.io/admin-sppgbuaran/" class="in-field-input font-mono text-xs">
-          </div>
-        </div>
-
-        <div class="space-y-1.5">
-          <label class="text-[11px] font-semibold text-[#1D1D1F] block">2. URL PWA Portal Data Penerima Manfaat</label>
-          <div class="in-field-box">
-            <span class="material-symbols-outlined text-base text-[#86868B] mr-2 flex-shrink-0">database</span>
-            <input type="url" id="inputUrlPm" required placeholder="https://fajarsidikrmd.github.io/pm-sppgbuaran/" class="in-field-input font-mono text-xs">
-          </div>
-        </div>
-
-        <div class="space-y-1.5">
-          <label class="text-[11px] font-semibold text-[#1D1D1F] block">3. URL PWA Kaldis (Kalender Distribusi)</label>
-          <div class="in-field-box">
-            <span class="material-symbols-outlined text-base text-[#86868B] mr-2 flex-shrink-0">event_note</span>
-            <input type="url" id="inputUrlKaldis" required placeholder="https://fajarsidikrmd.github.io/kaldis-sppgbuaran/" class="in-field-input font-mono text-xs">
-          </div>
-        </div>
-
-        <label class="flex items-center justify-between p-3.5 rounded-2xl bg-[#F5F5F7] cursor-pointer">
-          <div class="pr-3">
-            <span class="font-semibold text-[#1D1D1F] block">Buka PWA di tab baru</span>
-            <span class="text-[11px] text-[#6E6E73]">Menjaga halaman profil publik tetap terbuka saat membuka aplikasi</span>
-          </div>
-          <input type="checkbox" id="checkOpenNewTab" class="w-4 h-4 rounded accent-[#1D1D1F]">
-        </label>
-
-        <div class="grid grid-cols-2 gap-2.5 pt-1">
-          <button type="button" onclick="resetDefaultPortalUrls()" class="h-10 bg-[#F5F5F7] hover:bg-black/[0.08] text-[#1D1D1F] rounded-full text-xs font-semibold cursor-pointer">
-            Reset Default
-          </button>
-          <button type="submit" class="h-10 bg-[#1D1D1F] hover:bg-black text-white rounded-full text-xs font-semibold cursor-pointer">
-            Simpan Tautan
-          </button>
-        </div>
+    <div id="gasSetupCard">
+      <h1>Hubungkan Web App Google Apps Script</h1>
+      <p>
+        Tempelkan URL deployment <strong>Web App (/exec)</strong> dari project Google Apps Script <strong>Portal SPPG Buaran</strong> agar wrapper ini memuat antarmuka real-time.
+      </p>
+      <form onsubmit="saveWrapperGasUrl(event)">
+        <input
+          type="url"
+          id="inputWrapperGasUrl"
+          class="setup-input"
+          required
+          placeholder="https://script.google.com/macros/s/.../exec">
+        <button type="submit" class="setup-btn">Simpan &amp; Muat Portal</button>
       </form>
+      <div class="setup-hint">
+        Tips: Anda juga dapat menyematkan URL <code>/exec</code> langsung pada variabel <code>DEFAULT_GAS_WEB_APP_URL</code> di dalam file <code>index.html</code> GitHub agar otomatis terbuka untuk semua pengunjung.
+      </div>
     </div>
   </div>
 
-  <!-- ========================================================================= -->
-  <!-- 6. JAVASCRIPT: DATA MITRA PUBLIK, PERIODE & KONFIGURASI PWA               -->
-  <!-- ========================================================================= -->
   <script>
-    var STORAGE_URLS_KEY = 'sppg_public_portal_urls_v1';
-    var DEFAULT_PORTAL_URLS = {
-      superAdmin: 'https://fajarsidikrmd.github.io/admin-sppgbuaran/',
-      pm: 'https://fajarsidikrmd.github.io/pm-sppgbuaran/',
-      kaldis: 'https://fajarsidikrmd.github.io/kaldis-sppgbuaran/',
-      openNewTab: false
-    };
+    // =========================================================================
+    // KONFIGURASI WRAPPER GITHUB PAGES -> GOOGLE APPS SCRIPT WEB APP (/exec)
+    // Isi DEFAULT_GAS_WEB_APP_URL dengan URL /exec hasil deploy GAS Anda
+    // =========================================================================
+    var DEFAULT_GAS_WEB_APP_URL = "";
+    var STORAGE_WRAPPER_KEY = "sppg_portal_gas_exec_url_v1";
 
-    var ANCHOR_DATE = new Date(2025, 9, 27, 0, 0, 0);
-    var SHORT_MONTHS_ID = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
-
-    var PUBLIC_PARTNERS = [
-      { name: "SDN Buaran 01", type: "SEKOLAH", unit: "SD", area: "Desa Buaran" },
-      { name: "SDN Buaran 02", type: "SEKOLAH", unit: "SD", area: "Desa Buaran" },
-      { name: "SDN Rengasbandung 01", type: "SEKOLAH", unit: "SD", area: "Desa Rengasbandung" },
-      { name: "SDN Rengasbandung 02", type: "SEKOLAH", unit: "SD", area: "Desa Rengasbandung" },
-      { name: "SDN Kendawa 02", type: "SEKOLAH", unit: "SD", area: "Desa Kendawa" },
-      { name: "SDN Kramat 01", type: "SEKOLAH", unit: "SD", area: "Desa Kramat" },
-      { name: "SDN Kramat 02", type: "SEKOLAH", unit: "SD", area: "Desa Kramat" },
-      { name: "KB Al Mu'tiah", type: "SEKOLAH", unit: "KB", area: "Desa Buaran" },
-      { name: "KB Al Hidayah", type: "SEKOLAH", unit: "KB", area: "Desa Rengasbandung" },
-      { name: "KB Permata", type: "SEKOLAH", unit: "KB", area: "Desa Rengasbandung" },
-      { name: "TK Pertiwi Buaran", type: "SEKOLAH", unit: "TK", area: "Desa Buaran" },
-      { name: "TK Pertiwi Rengasbandung", type: "SEKOLAH", unit: "TK", area: "Desa Rengasbandung" },
-      { name: "RA Al Ma'mur", type: "SEKOLAH", unit: "RA", area: "Desa Kendawa" },
-      { name: "SMPN 4 Jatibarang", type: "SEKOLAH", unit: "SMP", area: "Kec. Jatibarang" },
-      { name: "SMK Mekatronik", type: "SEKOLAH", unit: "SMK", area: "Kec. Jatibarang" },
-      { name: "Posyandu Buaran Pos 1", type: "POSYANDU", unit: "POS 3B", area: "Desa Buaran" },
-      { name: "Posyandu Buaran Pos 2", type: "POSYANDU", unit: "POS 3B", area: "Desa Buaran" },
-      { name: "Posyandu Buaran Pos 3", type: "POSYANDU", unit: "POS 3B", area: "Desa Buaran" },
-      { name: "Posyandu Buaran Pos 4", type: "POSYANDU", unit: "POS 3B", area: "Desa Buaran" },
-      { name: "Posyandu Buaran Pos 5", type: "POSYANDU", unit: "POS 3B", area: "Desa Buaran" },
-      { name: "Posyandu Rengasbandung Pos 1", type: "POSYANDU", unit: "POS 3B", area: "Desa Rengasbandung" },
-      { name: "Posyandu Rengasbandung Pos 2", type: "POSYANDU", unit: "POS 3B", area: "Desa Rengasbandung" },
-      { name: "Posyandu Rengasbandung Pos 3", type: "POSYANDU", unit: "POS 3B", area: "Desa Rengasbandung" },
-      { name: "Posyandu Rengasbandung Pos 4", type: "POSYANDU", unit: "POS 3B", area: "Desa Rengasbandung" },
-      { name: "Posyandu Rengasbandung Pos 5", type: "POSYANDU", unit: "POS 3B", area: "Desa Rengasbandung" },
-      { name: "Posyandu Rengasbandung Pos 6", type: "POSYANDU", unit: "POS 3B", area: "Desa Rengasbandung" }
-    ];
-
-    var deferredInstallPrompt = null;
-
-    function getPortalConfig() {
+    function getConfiguredGasUrl() {
       try {
-        var raw = localStorage.getItem(STORAGE_URLS_KEY);
-        if (!raw) return Object.assign({}, DEFAULT_PORTAL_URLS);
-        return Object.assign({}, DEFAULT_PORTAL_URLS, JSON.parse(raw));
-      } catch (e) {
-        return Object.assign({}, DEFAULT_PORTAL_URLS);
-      }
-    }
-
-    function formatShortUrl(urlStr) {
-      return String(urlStr || '').replace(/^https?:\/\//i, '').replace(/\/$/, '');
-    }
-
-    function applyPortalUrlsToDom() {
-      var cfg = getPortalConfig();
-      var targetAttr = cfg.openNewTab ? '_blank' : '_self';
-      var relAttr = cfg.openNewTab ? 'noopener noreferrer' : '';
-
-      var mappings = [
-        { btn: 'cardLinkSuperAdmin', disp: 'displayUrlSuperAdmin', url: cfg.superAdmin },
-        { btn: 'cardLinkPm', disp: 'displayUrlPm', url: cfg.pm },
-        { btn: 'cardLinkKaldis', disp: 'displayUrlKaldis', url: cfg.kaldis }
-      ];
-
-      mappings.forEach(function(m) {
-        var btnEl = document.getElementById(m.btn);
-        var dispEl = document.getElementById(m.disp);
-        if (btnEl) {
-          btnEl.href = m.url;
-          btnEl.target = targetAttr;
-          if (relAttr) btnEl.rel = relAttr;
-          else btnEl.removeAttribute('rel');
+        var params = new URLSearchParams(window.location.search);
+        var queryExec = params.get("exec") || params.get("gasUrl");
+        if (queryExec && /^https:\/\/script\.google\.com\//i.test(queryExec.trim())) {
+          localStorage.setItem(STORAGE_WRAPPER_KEY, queryExec.trim());
+          params.delete("exec");
+          params.delete("gasUrl");
+          var cleanSearch = params.toString();
+          var cleanUrl = window.location.pathname + (cleanSearch ? ("?" + cleanSearch) : "") + window.location.hash;
+          window.history.replaceState({}, "", cleanUrl);
+          return queryExec.trim();
         }
-        if (dispEl) dispEl.innerText = formatShortUrl(m.url);
-      });
-    }
+      } catch (e) {}
 
-    function calculatePeriodeInfo(dateObj) {
-      var target = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate(), 0, 0, 0);
-      if (target.getTime() < ANCHOR_DATE.getTime()) {
-        return { number: 1, name: 'Periode 1' };
+      if (DEFAULT_GAS_WEB_APP_URL && /^https:\/\/script\.google\.com\//i.test(DEFAULT_GAS_WEB_APP_URL.trim())) {
+        return DEFAULT_GAS_WEB_APP_URL.trim();
       }
-      var diffDays = Math.floor((target.getTime() - ANCHOR_DATE.getTime()) / 86400000);
-      var periodNumber = Math.floor(diffDays / 14) + 1;
-      return {
-        number: periodNumber,
-        name: 'Periode ' + periodNumber
-      };
-    }
 
-    function getPeriodDateRangeStr(periodNum) {
-      var startDate = new Date(ANCHOR_DATE.getTime() + ((periodNum - 1) * 14 * 86400000));
-      var endDate = new Date(startDate.getTime() + (13 * 86400000));
-      return startDate.getDate() + ' ' + SHORT_MONTHS_ID[startDate.getMonth()] + '–' +
-             endDate.getDate() + ' ' + SHORT_MONTHS_ID[endDate.getMonth()];
-    }
-
-    function updatePublicCycleInfo() {
-      var now = new Date();
-      var pInfo = calculatePeriodeInfo(now);
-      var rangeStr = getPeriodDateRangeStr(pInfo.number);
-
-      var heroPeriod = document.getElementById('heroCurrentPeriodLabel');
-      if (heroPeriod) heroPeriod.innerText = pInfo.name;
-
-      var bannerText = document.getElementById('bannerDefaultText');
-      if (bannerText) {
-        bannerText.innerText = 'SPPG Brebes Jatibarang Buaran • Siklus Berjalan: ' + pInfo.name + ' (' + rangeStr + ')';
-      }
-    }
-
-    function updateWibClock() {
-      var clockEl = document.getElementById('liveWibClock');
-      if (!clockEl) return;
       try {
-        var wibStr = new Intl.DateTimeFormat('id-ID', {
-          timeZone: 'Asia/Jakarta',
-          hour: '2-digit',
-          minute: '2-digit',
-          hour12: false
-        }).format(new Date()).replace('.', ':');
-        clockEl.innerText = wibStr + ' WIB';
-      } catch (e) {
-        var d = new Date();
-        clockEl.innerText = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0') + ' WIB';
-      }
+        var saved = localStorage.getItem(STORAGE_WRAPPER_KEY);
+        if (saved && /^https:\/\/script\.google\.com\//i.test(saved.trim())) {
+          return saved.trim();
+        }
+      } catch (e) {}
+
+      return "";
     }
 
-    function filterPublicPartners(typeFilter) {
-      var btnMap = {
-        'ALL': document.getElementById('btnMitraAll'),
-        'SEKOLAH': document.getElementById('btnMitraSekolah'),
-        'POSYANDU': document.getElementById('btnMitraPosyandu')
+    function mountGasIframe(execUrl) {
+      var frame = document.getElementById("gasAppFrame");
+      var overlay = document.getElementById("wrapperSplashOverlay");
+      var loadingBox = document.getElementById("splashLoadingBox");
+      var setupCard = document.getElementById("gasSetupCard");
+
+      if (!execUrl) {
+        if (loadingBox) loadingBox.style.display = "none";
+        if (setupCard) setupCard.style.display = "block";
+        return;
+      }
+
+      if (setupCard) setupCard.style.display = "none";
+      if (loadingBox) loadingBox.style.display = "flex";
+
+      var targetUrl = execUrl;
+      if (window.location.hash) {
+        targetUrl += window.location.hash;
+      }
+
+      frame.onload = function() {
+        setTimeout(function() {
+          if (overlay) overlay.classList.add("is-hidden");
+        }, 220);
       };
 
-      Object.keys(btnMap).forEach(function(k) {
-        var btn = btnMap[k];
-        if (!btn) return;
-        btn.className = (k === typeFilter)
-          ? 'h-7 px-3.5 rounded-full bg-[#1D1D1F] text-white text-[11px] font-semibold cursor-pointer transition-all'
-          : 'h-7 px-3.5 rounded-full text-[#6E6E73] hover:text-[#1D1D1F] text-[11px] font-semibold cursor-pointer transition-all';
-      });
+      // Safety fallback hide after 6s so user is never blocked
+      setTimeout(function() {
+        if (overlay) overlay.classList.add("is-hidden");
+      }, 6000);
 
-      var grid = document.getElementById('publicPartnerGrid');
-      if (!grid) return;
-
-      var filtered = PUBLIC_PARTNERS.filter(function(p) {
-        return typeFilter === 'ALL' || p.type === typeFilter;
-      });
-
-      grid.innerHTML = filtered.map(function(p) {
-        var isPos = (p.type === 'POSYANDU');
-        var iconName = isPos ? 'child_care' : 'school';
-        return '<div class="p-3.5 rounded-2xl bg-[#F5F5F7] border border-black/[0.04] flex items-center justify-between gap-2.5">' +
-          '<div class="flex items-center gap-2.5 min-w-0">' +
-            '<div class="w-8 h-8 rounded-xl bg-white text-[#1D1D1F] flex items-center justify-center flex-shrink-0 border border-black/[0.05]">' +
-              '<span class="material-symbols-outlined text-base">' + iconName + '</span>' +
-            '</div>' +
-            '<div class="min-w-0">' +
-              '<span class="font-semibold text-[#1D1D1F] block truncate">' + p.name + '</span>' +
-              '<span class="text-[10.5px] text-[#86868B] block truncate">' + p.area + '</span>' +
-            '</div>' +
-          '</div>' +
-          '<span class="px-2 py-0.5 rounded-full bg-white text-[#6E6E73] font-mono text-[10px] font-semibold flex-shrink-0 border border-black/[0.05]">' + p.unit + '</span>' +
-        '</div>';
-      }).join('');
+      frame.src = targetUrl;
     }
 
-    function toggleMobilePublicMenu(forceState) {
-      var drawer = document.getElementById('mobilePublicMenuDrawer');
-      var icon = document.getElementById('iconMobileMenu');
-      if (!drawer) return;
-      var willOpen = (typeof forceState === 'boolean') ? forceState : drawer.classList.contains('hidden');
-      drawer.classList.toggle('hidden', !willOpen);
-      if (icon) icon.innerText = willOpen ? 'close' : 'menu';
+    function openWrapperSetup() {
+      var overlay = document.getElementById("wrapperSplashOverlay");
+      var loadingBox = document.getElementById("splashLoadingBox");
+      var setupCard = document.getElementById("gasSetupCard");
+      var input = document.getElementById("inputWrapperGasUrl");
+
+      if (input) input.value = getConfiguredGasUrl();
+      if (loadingBox) loadingBox.style.display = "none";
+      if (setupCard) setupCard.style.display = "block";
+      if (overlay) overlay.classList.remove("is-hidden");
     }
 
-    function openUrlConfigModal() {
-      var cfg = getPortalConfig();
-      document.getElementById('inputUrlSuperAdmin').value = cfg.superAdmin;
-      document.getElementById('inputUrlPm').value = cfg.pm;
-      document.getElementById('inputUrlKaldis').value = cfg.kaldis;
-      document.getElementById('checkOpenNewTab').checked = !!cfg.openNewTab;
-      var modal = document.getElementById('modalConfigUrls');
-      if (modal) {
-        modal.classList.remove('hidden');
-        modal.style.display = 'flex';
-      }
-    }
-
-    function closeUrlConfigModal() {
-      var modal = document.getElementById('modalConfigUrls');
-      if (modal) {
-        modal.classList.add('hidden');
-        modal.style.display = 'none';
-      }
-    }
-
-    function savePortalUrls(e) {
+    function saveWrapperGasUrl(e) {
       if (e && e.preventDefault) e.preventDefault();
-      var newCfg = {
-        superAdmin: document.getElementById('inputUrlSuperAdmin').value.trim(),
-        pm: document.getElementById('inputUrlPm').value.trim(),
-        kaldis: document.getElementById('inputUrlKaldis').value.trim(),
-        openNewTab: document.getElementById('checkOpenNewTab').checked
-      };
+      var val = document.getElementById("inputWrapperGasUrl").value.trim();
+      if (!val) return;
       try {
-        localStorage.setItem(STORAGE_URLS_KEY, JSON.stringify(newCfg));
+        localStorage.setItem(STORAGE_WRAPPER_KEY, val);
       } catch (err) {}
-      applyPortalUrlsToDom();
-      closeUrlConfigModal();
-      showToast('Konfigurasi URL sub-PWA berhasil disimpan.');
+      mountGasIframe(val);
     }
 
-    function resetDefaultPortalUrls() {
-      try {
-        localStorage.removeItem(STORAGE_URLS_KEY);
-      } catch (err) {}
-      applyPortalUrlsToDom();
-      closeUrlConfigModal();
-      showToast('Tautan URL dikembalikan ke pengaturan default.');
-    }
-
-    function showToast(msg) {
-      var topBar = document.getElementById('topAnnouncementBar');
-      var defContent = document.getElementById('bannerDefaultContent');
-      var toastContent = document.getElementById('bannerToastContent');
-      var toastRunner = document.getElementById('toastRunner');
-      var toastMsg = document.getElementById('toastMsg');
-      if (!toastContent || !toastRunner || !toastMsg) return;
-
-      toastMsg.innerText = msg;
-      if (defContent) {
-        defContent.classList.add('hidden');
-        defContent.style.display = 'none';
-      }
-      toastContent.classList.remove('hidden');
-      toastContent.style.display = 'flex';
-
-      toastRunner.classList.remove('toast-run-once');
-      void toastRunner.offsetWidth;
-      var containerW = topBar.clientWidth || window.innerWidth || 800;
-      toastRunner.style.setProperty('--container-width', containerW + 'px');
-      toastRunner.style.setProperty('--marquee-speed', '7.5s');
-      toastRunner.classList.add('toast-run-once');
-      toastRunner.onanimationend = function() {
-        hideToast();
-      };
-    }
-
-    function hideToast() {
-      var defContent = document.getElementById('bannerDefaultContent');
-      var toastContent = document.getElementById('bannerToastContent');
-      if (toastContent) {
-        toastContent.classList.add('hidden');
-        toastContent.style.display = 'none';
-      }
-      if (defContent) {
-        defContent.classList.remove('hidden');
-        defContent.style.display = 'flex';
-      }
-    }
-
-    /* Dynamic Web App Manifest */
-    function initStandalonePwaManifest() {
+    function initPwaManifest() {
       try {
         var manifestObj = {
-          name: 'SPPG Brebes Jatibarang Buaran',
-          short_name: 'SPPG Buaran',
-          description: 'Portal Informasi Publik & Layanan Digital SPPG Brebes Jatibarang Buaran',
-          start_url: 'https://fajarsidikrmd.github.io/portal-sppgbuaran/',
-          scope: 'https://fajarsidikrmd.github.io/portal-sppgbuaran/',
-          display: 'standalone',
-          background_color: '#F5F5F7',
-          theme_color: '#F5F5F7',
+          name: "SPPG Brebes Jatibarang Buaran",
+          short_name: "SPPG Buaran",
+          description: "Portal Informasi Publik & Layanan Digital SPPG Brebes Jatibarang Buaran",
+          start_url: "https://fajarsidikrmd.github.io/portal-sppgbuaran/",
+          scope: "https://fajarsidikrmd.github.io/portal-sppgbuaran/",
+          display: "standalone",
+          background_color: "#F5F5F7",
+          theme_color: "#F5F5F7",
           icons: [
             {
-              src: 'https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png',
-              sizes: '512x512',
-              type: 'image/png',
-              purpose: 'any maskable'
+              src: "https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png",
+              sizes: "512x512",
+              type: "image/png",
+              purpose: "any maskable"
             }
           ]
         };
-        var manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: 'application/manifest+json' });
-        var manifestUrl = URL.createObjectURL(manifestBlob);
-        var linkEl = document.createElement('link');
-        linkEl.rel = 'manifest';
-        linkEl.href = manifestUrl;
-        document.head.appendChild(linkEl);
+        var blob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
+        var url = URL.createObjectURL(blob);
+        var link = document.createElement("link");
+        link.rel = "manifest";
+        link.href = url;
+        document.head.appendChild(link);
       } catch (e) {}
     }
 
-    window.addEventListener('beforeinstallprompt', function(e) {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      var btnInstall = document.getElementById('btnInstallPwa');
-      if (btnInstall) {
-        btnInstall.classList.remove('hidden');
-        btnInstall.style.display = 'inline-flex';
-      }
-    });
-
-    function triggerInstallPwa() {
-      if (!deferredInstallPrompt) return;
-      deferredInstallPrompt.prompt();
-      deferredInstallPrompt.userChoice.then(function() {
-        deferredInstallPrompt = null;
-        var btnInstall = document.getElementById('btnInstallPwa');
-        if (btnInstall) btnInstall.classList.add('hidden');
-      });
-    }
-
-    window.addEventListener('DOMContentLoaded', function() {
-      initStandalonePwaManifest();
-      applyPortalUrlsToDom();
-      updatePublicCycleInfo();
-      filterPublicPartners('ALL');
-      updateWibClock();
-      setInterval(updateWibClock, 15000);
+    window.addEventListener("DOMContentLoaded", function() {
+      initPwaManifest();
+      var execUrl = getConfiguredGasUrl();
+      mountGasIframe(execUrl);
     });
   </script>
 </body>
