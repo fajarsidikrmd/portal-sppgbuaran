@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Portal - SPPG Buaran</title>
-  <meta name="description" content="Portal resmi informasi publik dan layanan terpadu Satuan Pelayanan Pemenuhan Gizi (SPPG) Brebes Jatibarang Buaran — Yayasan Lumina Untuk Negeri, Program Makan Bergizi Gratis (MBG) Badan Gizi Nasional.">
+  <meta name="description" content="Portal resmi informasi publik dan layanan terpadu Satuan Pelayanan Pemenuhan Gizi (SPPG) Buaran — Yayasan Lumina Untuk Negeri, Program Makan Bergizi Gratis (MBG) Badan Gizi Nasional.">
   <link rel="canonical" href="https://fajarsidikrmd.github.io/portal-sppgbuaran/">
 
   <!-- OPEN GRAPH / WHATSAPP LINK PREVIEW -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="sppgbuaran. — Satuan Pelayanan Pemenuhan Gizi Brebes Jatibarang Buaran">
-  <meta property="og:description" content="Portal informasi publik dan layanan terpadu SPPG Brebes Jatibarang Buaran (Yayasan Lumina Untuk Negeri) — Program Makan Bergizi Gratis BGN.">
+  <meta property="og:description" content="Portal informasi publik dan layanan terpadu SPPG Buaran (Yayasan Lumina Untuk Negeri) — Program Makan Bergizi Gratis BGN.">
   <meta property="og:url" content="https://fajarsidikrmd.github.io/portal-sppgbuaran/">
   <meta property="og:image" content="https://fajarsidikrmd.github.io/portal-sppgbuaran/banner-portal.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -183,33 +183,6 @@
       line-height: 1.5;
     }
 
-    /* Floating gear trigger to update GAS /exec URL anytime */
-    #btnReconfigWrapper {
-      position: fixed;
-      bottom: 14px;
-      right: 14px;
-      z-index: 40;
-      width: 32px;
-      height: 32px;
-      border-radius: 9999px;
-      border: 1px solid rgba(0, 0, 0, 0.08);
-      background-color: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(10px);
-      color: #6E6E73;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      opacity: 0.45;
-      transition: opacity 0.2s ease, transform 0.2s ease;
-    }
-
-    #btnReconfigWrapper:hover {
-      opacity: 1;
-      transform: scale(1.06);
-      color: #1D1D1F;
-    }
   </style>
 </head>
 <body>
@@ -217,13 +190,10 @@
   <!-- FULLSCREEN GAS WEB APP FRAME -->
   <iframe
     id="gasAppFrame"
-    title="Portal Terpadu SPPG Brebes Jatibarang Buaran"
+    title="Portal Terpadu SPPG Buaran"
     allow="geolocation; clipboard-read; clipboard-write"
     loading="eager">
   </iframe>
-
-  <!-- FLOATING WRAPPER CONFIG BUTTON -->
-  <button type="button" id="btnReconfigWrapper" onclick="openWrapperSetup()" title="Atur URL Web App GAS (/exec)">⚙</button>
 
   <!-- SPLASH & CONFIG OVERLAY -->
   <div id="wrapperSplashOverlay">
@@ -260,7 +230,7 @@
     // KONFIGURASI WRAPPER GITHUB PAGES -> GOOGLE APPS SCRIPT WEB APP (/exec)
     // Isi DEFAULT_GAS_WEB_APP_URL dengan URL /exec hasil deploy GAS Anda
     // =========================================================================
-    var DEFAULT_GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycby6jml6bqsV1cJ7R3m3e1EjXhIw28zIlcchEyfX8KxnNJQW7LF-YpeVW4MkbcH5iLQDyg/exec";
+    var DEFAULT_GAS_WEB_APP_URL = "";
     var STORAGE_WRAPPER_KEY = "sppg_portal_gas_exec_url_v1";
 
     function getConfiguredGasUrl() {
@@ -326,18 +296,6 @@
       frame.src = targetUrl;
     }
 
-    function openWrapperSetup() {
-      var overlay = document.getElementById("wrapperSplashOverlay");
-      var loadingBox = document.getElementById("splashLoadingBox");
-      var setupCard = document.getElementById("gasSetupCard");
-      var input = document.getElementById("inputWrapperGasUrl");
-
-      if (input) input.value = getConfiguredGasUrl();
-      if (loadingBox) loadingBox.style.display = "none";
-      if (setupCard) setupCard.style.display = "block";
-      if (overlay) overlay.classList.remove("is-hidden");
-    }
-
     function saveWrapperGasUrl(e) {
       if (e && e.preventDefault) e.preventDefault();
       var val = document.getElementById("inputWrapperGasUrl").value.trim();
@@ -351,9 +309,9 @@
     function initPwaManifest() {
       try {
         var manifestObj = {
-          name: "SPPG Brebes Jatibarang Buaran",
+          name: "SPPG Buaran",
           short_name: "SPPG Buaran",
-          description: "Portal Informasi Publik & Layanan Digital SPPG Brebes Jatibarang Buaran",
+          description: "Portal Informasi Publik & Layanan Digital SPPG Buaran",
           start_url: "https://fajarsidikrmd.github.io/portal-sppgbuaran/",
           scope: "https://fajarsidikrmd.github.io/portal-sppgbuaran/",
           display: "standalone",
