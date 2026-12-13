@@ -39,9 +39,6 @@
       height: 100%;
       overflow: hidden;
       background-color: #F5F5F7;
-      color: #1D1D1F;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
-      -webkit-font-smoothing: antialiased;
     }
 
     #gasAppFrame {
@@ -54,121 +51,19 @@
       padding: 0;
       display: block;
       background-color: #F5F5F7;
-      z-index: 10;
-    }
-
-    #wrapperSplashOverlay {
-      position: fixed;
-      inset: 0;
-      z-index: 50;
-      background-color: #F5F5F7;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      text-align: center;
-      transition: opacity 0.35s ease, visibility 0.35s ease;
-    }
-
-    #wrapperSplashOverlay.is-hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-
-    .splash-logo {
-      width: 84px;
-      height: 84px;
-      object-fit: contain;
-      margin-bottom: 20px;
-    }
-
-    .splash-bar-track {
-      width: 176px;
-      height: 4px;
-      border-radius: 9999px;
-      background-color: rgba(0, 0, 0, 0.09);
-      overflow: hidden;
-    }
-
-    .splash-bar-fill {
-      width: 45%;
-      height: 100%;
-      border-radius: 9999px;
-      background-color: #1D1D1F;
-      animation: loadingSlide 1.4s ease-in-out infinite alternate;
-    }
-
-    @keyframes loadingSlide {
-      0% { transform: translateX(-30%); width: 35%; }
-      100% { transform: translateX(130%); width: 55%; }
-    }
-
-    .splash-caption {
-      margin-top: 12px;
-      font-size: 12px;
-      font-weight: 500;
-      color: #86868B;
-      letter-spacing: -0.01em;
-    }
-
-    /* Read-only maintenance notice (never exposes any URL input form to public visitors) */
-    #publicStandbyCard {
-      display: none;
-      width: 100%;
-      max-width: 380px;
-      background-color: #FFFFFF;
-      border-radius: 24px;
-      border: 1px solid rgba(0, 0, 0, 0.06);
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.05);
-      padding: 28px 24px;
-      text-align: center;
-    }
-
-    #publicStandbyCard h1 {
-      margin: 0 0 8px 0;
-      font-size: 16px;
-      font-weight: 700;
-      color: #1D1D1F;
-      letter-spacing: -0.015em;
-    }
-
-    #publicStandbyCard p {
-      margin: 0;
-      font-size: 12.5px;
-      line-height: 1.55;
-      color: #6E6E73;
     }
   </style>
 </head>
 <body>
 
-  <!-- FULLSCREEN READ-ONLY GAS WEB APP FRAME -->
+  <!-- FULLSCREEN READ-ONLY GAS WEB APP FRAME (SPLASHSCREEN & UI RENDERED DIRECTLY BY GAS) -->
   <iframe
     id="gasAppFrame"
+    src="https://script.google.com/macros/s/AKfycby6jml6bqsV1cJ7R3m3e1EjXhIw28zIlcchEyfX8KxnNJQW7LF-YpeVW4MkbcH5iLQDyg/exec"
     title="Portal - SPPG Buaran"
     allow="geolocation"
     loading="eager">
   </iframe>
-
-  <!-- SPLASH & STANDBY OVERLAY -->
-  <div id="wrapperSplashOverlay">
-    <div id="splashLoadingBox" style="display:flex; flex-direction:column; align-items:center;">
-      <img src="https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png" alt="Logo SPPG Buaran" class="splash-logo">
-      <div class="splash-bar-track">
-        <div class="splash-bar-fill"></div>
-      </div>
-      <div class="splash-caption">Memuat Portal SPPG Buaran...</div>
-    </div>
-
-    <div id="publicStandbyCard">
-      <h1>SPPG Buaran</h1>
-      <p>
-        Portal informasi publik sedang dalam penyelarasan sistem. Silakan muat ulang halaman beberapa saat lagi.
-      </p>
-    </div>
-  </div>
 
   <script>
     // =========================================================================
@@ -177,37 +72,12 @@
     const PORTAL_SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/1RUv2vz3ktKe_2ioR-aVi76mqopR0GVZFwGL5SiIsF1U/edit?gid=198848029#gid=198848029";
     const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycby6jml6bqsV1cJ7R3m3e1EjXhIw28zIlcchEyfX8KxnNJQW7LF-YpeVW4MkbcH5iLQDyg/exec";
 
-    function mountLockedGasFrame() {
+    (function initPurePwaWrapper() {
       var frame = document.getElementById("gasAppFrame");
-      var overlay = document.getElementById("wrapperSplashOverlay");
-      var loadingBox = document.getElementById("splashLoadingBox");
-      var standbyCard = document.getElementById("publicStandbyCard");
-
-      var isValidExec = /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/i.test(GAS_WEB_APP_URL) &&
-                        GAS_WEB_APP_URL.indexOf("GANTI_DENGAN_ID") === -1;
-
-      if (!isValidExec) {
-        if (loadingBox) loadingBox.style.display = "none";
-        if (standbyCard) standbyCard.style.display = "block";
-        return;
+      if (frame && window.location.hash) {
+        frame.src = GAS_WEB_APP_URL + window.location.hash;
       }
 
-      var targetUrl = GAS_WEB_APP_URL + (window.location.hash || "");
-
-      frame.onload = function() {
-        setTimeout(function() {
-          if (overlay) overlay.classList.add("is-hidden");
-        }, 220);
-      };
-
-      setTimeout(function() {
-        if (overlay) overlay.classList.add("is-hidden");
-      }, 6000);
-
-      frame.src = targetUrl;
-    }
-
-    function initPwaManifest() {
       try {
         var manifestObj = {
           name: "Portal - SPPG Buaran",
@@ -234,12 +104,7 @@
         link.href = url;
         document.head.appendChild(link);
       } catch (e) {}
-    }
-
-    window.addEventListener("DOMContentLoaded", function() {
-      initPwaManifest();
-      mountLockedGasFrame();
-    });
+    })();
   </script>
 </body>
 </html>
