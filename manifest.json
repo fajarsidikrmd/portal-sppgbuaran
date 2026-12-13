@@ -1,0 +1,28 @@
+{
+  "name": "Portal - SPPG Buaran",
+  "short_name": "SPPG Buaran",
+  "description": "Portal Informasi Publik & Layanan Digital SPPG Buaran — Yayasan Lumina Untuk Negeri",
+  "id": "/portal-sppgbuaran/",
+  "start_url": "/portal-sppgbuaran/",
+  "scope": "/portal-sppgbuaran/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F5F7",
+  "theme_color": "#F5F5F7",
+  "lang": "id",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://fajarsidikrmd.github.io/pm-sppgbuaran/icon-sidebar.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
